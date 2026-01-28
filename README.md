@@ -25,29 +25,6 @@ The website is fully responsive and optimized for different screen sizes.
 
 ---
 
-## 📂 Project Structure
-
-portfolio/
-│
-├── index.html          # Home page
-├── resume.html         # About / Education details
-├── projects.html       # Experience & skills
-├── certified.html      # Certifications
-├── contact.html        # Contact information
-│
-├── css/
-│   └── styles.css      # Main stylesheet
-│
-├── js/
-│   └── scripts.js      # JavaScript logic
-│
-├── assets/
-│   ├── images          # Images and media
-│   └── resume.pdf      # Downloadable resume
-│
-└── README.md           # Project documentations
----
-
 ## 🎯 Features
 
 - Clean and modern user interface  
